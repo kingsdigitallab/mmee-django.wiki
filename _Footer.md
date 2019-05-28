@@ -1,1 +1,1 @@
-Sensing Place. How to 
+Sensing Place Wiki
