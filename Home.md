@@ -1,1 +1,2 @@
-Welcome to the mmee-django wiki!
+# Welcome to the Sensing Place Wiki pages
+
